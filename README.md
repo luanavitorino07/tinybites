@@ -13,12 +13,12 @@ O TinyBites ajuda pais e responsáveis na alimentação de crianças de **0 a 12
 
 > Aviso: o TinyBites oferece sugestões de receitas, não planos alimentares. Ele não substitui o acompanhamento de um nutricionista ou pediatra.
 
-Projeto desenvolvido pela equipe **The Hoppers** para a competição **Technovation Girls**.
+Projeto desenvolvido pela equipe **The Hoppers** para a competição **Technovation Girls 2025**.
 
 ## Reconhecimento 🏅
 
 - 2º lugar na Technovation Summer School for Girls (USP São Carlos)
-- Semifinalista na competição internacional da Technovation Girls
+- Semifinalista na competição internacional da Technovation Girls 2025
 
 ## Vídeos e documentos
 
@@ -110,12 +110,12 @@ TinyBites helps parents and caregivers feed children aged **0 to 12**. Based on 
 
 > Note: TinyBites offers recipe suggestions, not diet plans. It does not replace guidance from a nutritionist or pediatrician.
 
-Developed by team **The Hoppers** for the **Technovation Girls** challenge.
+Developed by team **The Hoppers** for the **Technovation Girls 2025** challenge.
 
 ## Recognition 🏅
 
 - 2nd place at Technovation Summer School for Girls (USP São Carlos)
-- Semifinalist in the international Technovation Girls competition
+- Semifinalist in the international Technovation Girls 2025 challenge
 
 ## Videos and documents
 
