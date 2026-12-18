@@ -1,9 +1,9 @@
-[![Ler em Português](https://img.shields.io/badge/Ler%20em-Portugu%C3%AAs-2E7D32)](#portugues)
-[![Read in English](https://img.shields.io/badge/Read%20in-English-1565C0)](#english)
+![Android](https://img.shields.io/badge/android-green?style=for-the-badge&logo=android&logoColor=white)
+[![Read in English](https://img.shields.io/badge/read-in_english-blue?style=for-the-badge)](#english)
 
 <a id="portugues"></a>
 
-# TinyBites
+# 🇧🇷 | TinyBites 🍽️
 
 Aplicativo mobile que sugere receitas com IA para pais e responsáveis, baseado em restrições alimentares, de tempo e de ingredientes.
 
@@ -11,14 +11,14 @@ Aplicativo mobile que sugere receitas com IA para pais e responsáveis, baseado 
 
 O TinyBites ajuda pais e responsáveis na alimentação de crianças de **0 a 12 anos**. A partir do perfil da criança (idade, restrições alimentares, necessidades médicas) e dos ingredientes disponíveis em casa, o app usa inteligência artificial para sugerir receitas personalizadas, práticas e equilibradas.
 
-> **Aviso:** o TinyBites oferece sugestões de receitas, não planos alimentares. Ele não substitui o acompanhamento de um nutricionista ou pediatra.
+> Aviso: o TinyBites oferece sugestões de receitas, não planos alimentares. Ele não substitui o acompanhamento de um nutricionista ou pediatra.
 
-Projeto desenvolvido pela equipe **The Hoppers** para o programa **Technovation**, em Franca-SP, Brasil.
+Projeto desenvolvido pela equipe **The Hoppers** para a competição **Technovation Girls**.
 
-## Reconhecimento
+## Reconhecimento 🏅
 
 - 2º lugar na Technovation Summer School for Girls (USP São Carlos)
-- Semifinalista na competição internacional da Technovation
+- Semifinalista na competição internacional da Technovation Girls
 
 ## Vídeos e documentos
 
@@ -26,9 +26,9 @@ Projeto desenvolvido pela equipe **The Hoppers** para o programa **Technovation*
 |---|---|
 | Pitch | [Assistir no YouTube](https://youtu.be/uDDzJhT6Hiw) |
 | Vídeo técnico | [Assistir no YouTube](https://youtu.be/H8C51BJMlss) |
-| Business Plan | [Ver documento](docs/businessPlan.pdf) |
-| Modo de uso | [Ver documento](docs/modeOfUse.pdf) |
-| Protótipo | [Ver protótipo](COLOQUE_AQUI_O_LINK_DO_PROTOTIPO) |
+| Business Plan | [Ver documento](docs/BusinessPlan.pdf) |
+| Modo de uso | [Ver documento](docs/HowToUse.pdf) |
+| Protótipo | [Ver protótipo](docs/Prototype.pdf) |
 
 ## Funcionalidades
 
@@ -46,7 +46,7 @@ Projeto desenvolvido pela equipe **The Hoppers** para o programa **Technovation*
 
 O app é distribuído como arquivo **APK** para Android.
 
-1. Baixe o APK: [TinyBites.apk](COLOQUE_AQUI_O_LINK_DO_APK)
+1. Baixe o APK: [TinyBites.apk](TinyBites.apk)
 2. Abra o arquivo no seu celular Android.
 3. Se o Android pedir, permita a instalação de apps de fontes desconhecidas para o navegador ou gerenciador de arquivos que você está usando.
 4. Conclua a instalação e abra o TinyBites.
@@ -55,7 +55,7 @@ O app é distribuído como arquivo **APK** para Android.
 
 ## Como usar
 
-O passo a passo completo, com imagens, está no [documento de Modo de uso](docs/modeOfUse.pdf). Resumindo:
+O passo a passo completo, com imagens, está no [documento de Modo de uso](docs/HowToUse.pdf). Resumindo:
 
 1. **Configurações** (ícone de engrenagem): escolha o idioma e clique em *Salvar*.
 2. **Membros** (ícone de pessoa): clique em *Adicionar +* e preencha sexo biológico, data de nascimento, altura, peso e restrições alimentares. É possível cadastrar vários membros e editar ou excluir depois.
@@ -64,7 +64,7 @@ O passo a passo completo, com imagens, está no [documento de Modo de uso](docs/
 
 ## Código-fonte
 
-O arquivo [TinyBites.aia](TinyBites.aia) é o projeto completo do app no MIT App Inventor (telas e blocos de programação). Para abrir e editar:
+O arquivo [TinyBites.aia](TinyBites.aia) é o projeto completo do app no MIT App Inventor. Para abrir e editar:
 
 1. Acesse o [MIT App Inventor](https://appinventor.mit.edu/) e entre com uma conta Google.
 2. Vá em **Projects > Import project (.aia) from my computer**.
@@ -72,9 +72,9 @@ O arquivo [TinyBites.aia](TinyBites.aia) é o projeto completo do app no MIT App
 
 ## Tecnologias
 
-- [MIT App Inventor](https://appinventor.mit.edu/): desenvolvimento do app com programação em blocos
+- [MIT App Inventor](https://appinventor.mit.edu/): desenvolvimento do app 
 - Gemini API: geração de receitas com inteligência artificial
-- Android (distribuição via APK)
+- Android: distribuição via APK
 
 ## Impacto e ODS
 
@@ -83,13 +83,6 @@ O TinyBites está alinhado aos Objetivos de Desenvolvimento Sustentável da ONU:
 - **ODS 2:** Fome Zero e Agricultura Sustentável
 - **ODS 3:** Saúde e Bem-Estar
 
-## Próximos passos
-
-- Lançamento na Play Store, após testes com usuários (versão Beta)
-- Integração com nutricionistas e profissionais de saúde
-- Comunidades online para troca de experiências entre pais e profissionais
-- Expansão para outros países
-- Melhorias contínuas com base no feedback dos usuários
 
 ## Equipe The Hoppers
 
@@ -103,13 +96,11 @@ O TinyBites está alinhado aos Objetivos de Desenvolvimento Sustentável da ONU:
 
 **Orientação:** Rauni Sérgio Costa, Gustavo Santos Miranda, Mateus Rossato Silva, Marcos Vinícus Cruz e Sarah Camila Silva de Abreu.
 
-Estudantes do curso de Desenvolvimento de Sistemas da ETEC Dr. Júlio Cardoso, Franca-SP, em parceria com o ICMC-USP.
-
 ---
 
 <a id="english"></a>
 
-# TinyBites
+# 🇬🇧 | TinyBites 🍽️
 
 Mobile app that suggests AI-powered recipes for parents and caregivers, based on dietary restrictions, available time and ingredients.
 
@@ -117,14 +108,14 @@ Mobile app that suggests AI-powered recipes for parents and caregivers, based on
 
 TinyBites helps parents and caregivers feed children aged **0 to 12**. Based on the child's profile (age, dietary restrictions, medical needs) and the ingredients available at home, the app uses artificial intelligence to suggest personalized, practical and balanced recipes.
 
-> **Note:** TinyBites offers recipe suggestions, not diet plans. It does not replace guidance from a nutritionist or pediatrician.
+> Note: TinyBites offers recipe suggestions, not diet plans. It does not replace guidance from a nutritionist or pediatrician.
 
-Developed by team **The Hoppers** for the **Technovation** program, in Franca-SP, Brazil.
+Developed by team **The Hoppers** for the **Technovation Girls** challenge.
 
-## Recognition
+## Recognition 🏅
 
 - 2nd place at Technovation Summer School for Girls (USP São Carlos)
-- Semifinalist in the international Technovation competition
+- Semifinalist in the international Technovation Girls competition
 
 ## Videos and documents
 
@@ -132,9 +123,9 @@ Developed by team **The Hoppers** for the **Technovation** program, in Franca-SP
 |---|---|
 | Pitch | [Watch on YouTube](https://youtu.be/uDDzJhT6Hiw) |
 | Technical video | [Watch on YouTube](https://youtu.be/H8C51BJMlss) |
-| Business Plan | [View document](docs/businessPlan.pdf) |
-| Mode of use | [View document](docs/modeOfUse.pdf) |
-| Prototype | [View prototype](COLOQUE_AQUI_O_LINK_DO_PROTOTIPO) |
+| Business Plan | [View document](docs/BusinessPlan.pdf) |
+| Mode of use | [View document](docs/HowToUse.pdf) |
+| Prototype | [View prototype](docs/Prototype.pdf) |
 
 ## Features
 
@@ -152,7 +143,7 @@ Developed by team **The Hoppers** for the **Technovation** program, in Franca-SP
 
 The app is distributed as an **APK** file for Android.
 
-1. Download the APK: [TinyBites.apk](COLOQUE_AQUI_O_LINK_DO_APK)
+1. Download the APK: [TinyBites.apk](TinyBites.apk)
 2. Open the file on your Android phone.
 3. If prompted, allow installing apps from unknown sources for the browser or file manager you are using.
 4. Finish the installation and open TinyBites.
@@ -161,7 +152,7 @@ An internet connection is required to generate AI-powered recipes.
 
 ## How to use
 
-The full step-by-step guide, with screenshots, is in the [Mode of use document](docs/modeOfUse.pdf). In short:
+The full step-by-step guide, with screenshots, is in the [Mode of use document](docs/HowToUse.pdf). In short:
 
 1. **Settings** (gear icon): choose your language and click *Save*.
 2. **Members** (person icon): click *Add +* and fill in biological sex, date of birth, height, weight and dietary restrictions. You can add several members and edit or delete them later.
@@ -178,9 +169,9 @@ The [TinyBites.aia](TinyBites.aia) file is the complete app project for MIT App 
 
 ## Built with
 
-- [MIT App Inventor](https://appinventor.mit.edu/): block-based app development
+- [MIT App Inventor](https://appinventor.mit.edu/): app development
 - Gemini API: AI-powered recipe generation
-- Android (distributed as an APK)
+- Android: distribution via APK
 
 ## Impact and SDGs
 
@@ -188,14 +179,6 @@ TinyBites is aligned with the UN Sustainable Development Goals:
 
 - **SDG 2:** Zero Hunger and Sustainable Agriculture
 - **SDG 3:** Good Health and Well-Being
-
-## Roadmap
-
-- Play Store launch after user testing (Beta version)
-- Integration with nutritionists and healthcare professionals
-- Online communities for parents and professionals to exchange experiences
-- Expansion to other countries
-- Continuous improvement based on user feedback
 
 ## Team The Hoppers
 
@@ -209,4 +192,3 @@ TinyBites is aligned with the UN Sustainable Development Goals:
 
 **Mentors:** Rauni Sérgio Costa, Gustavo Santos Miranda, Mateus Rossato Silva, Marcos Vinícus Cruz and Sarah Camila Silva de Abreu.
 
-Systems Development students at ETEC Dr. Júlio Cardoso, Franca-SP, in partnership with ICMC-USP.
